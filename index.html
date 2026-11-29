@@ -27,24 +27,91 @@
 
         <!-- 2. 自己紹介 (id="about") -->
         <section id="about" class="mb-16 pt-10">
-            <h2 class="text-2xl font-bold text-slate-600 mb-4">自己紹介</h2>
+            <h2 class="text-2xl font-bold text-slate-600 mb-6">自己紹介</h2>
             
-            <div class="flex flex-col-reverse md:flex-row items-start gap-8">
-                
-                <!-- 左側：テキストエリア（2/3の幅：w-full md:w-2/3） -->
-                <div class="w-full md:w-2/3 md:pr-6">
-                    <p class="leading-relaxed">
-                        ここに詳しいプロフィールや自己紹介文が入ります。<br>
+            <!-- 上段：経歴（全幅） -->
+            <div class="mb-10">
+                <h3 class="text-lg font-bold text-slate-600 mb-3 border-b-2 border-amber-200 pb-1 inline-block">
+                    経歴
+                </h3>
+                <div class="space-y-4 leading-relaxed text-slate-600">
+                    <p>
+                        建築業界の設計事務所にて、木造住宅の構造設計および構造図書作成業務に長く従事してきました。当初は意匠設計を志望していましたが、1社目の社長に勧められたことをきっかけに構造設計の道へ進み、建物の安全性を論理的に支える面白さに魅了されました。
+                    </p>
+                    <p>
+                        以前からプログラミングに関心がありましたが、なかなか一歩を踏み出せずにいました。直近の職場を退職した際、同僚から教育訓練給付金制度について教えてもらったことを機に学習を決意。オンラインスクール「COACHTECH」にてPHP / Laravelを用いたWebアプリケーション開発を学び、IT業界への入り口に立つことができました。
+                    </p>
+                    <p>
+                        学習を進める中でインフラやセキュリティなど幅広い領域にも関心が広がっており、今後はWebアプリ制作にとどまらず、多様な分野へ積極的に挑戦していきたいと考えています。
                     </p>
                 </div>
+            </div>
 
-                <!-- 右側：プロフィール画像エリア（1/3の幅：w-full md:w-1/3） -->
-                <div class="w-full md:w-1/3 flex justify-start">
-                    <div class="w-48 md:w-full aspect-square">
+            <!-- 中段：(左) 家族について 2/3 ＋ (右) プロフィール画像 1/3 -->
+            <div class="flex flex-col-reverse md:flex-row items-center gap-8 mb-10">
+                
+                <!-- 左側：家族について（2/3の幅） -->
+                <div class="w-full md:w-2/3">
+                    <div class="bg-amber-50/70 border-l-4 border-amber-300 p-6 rounded-r-md">
+                        <h3 class="text-lg font-bold text-slate-600 mb-3 flex items-center gap-2">
+                            <span>🐾</span> 大切な家族
+                        </h3>
+                        <div class="space-y-3 leading-relaxed text-slate-600">
+                            <p>
+                                2匹の愛犬と一緒に暮らしています。私にとっては「弟」や「娘」のようなかけがえのない家族です。
+                            </p>
+                            <p>
+                                辛いことがあった時には、本当に心配そうな表情や態度でそっと寄り添い、私を支えてくれます。いつもたくさんの幸せと癒しをくれるこの子たちを、私も同じように幸せにして癒してあげることが日々の原動力です。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右側：プロフィール画像（1/3の幅） -->
+                <div class="w-full md:w-1/3 flex justify-start md:justify-end">
+                    <div class="w-48 md:w-full max-w-[240px] aspect-square">
                         <img src="images/kana-profile-icon.jpeg" alt="Kanaのプロフィール画像" class="w-full h-full object-cover">
                     </div>
                 </div>
 
+            </div>
+
+            <!-- 下段：趣味（3列グリッド） -->
+            <div>
+                <h3 class="text-lg font-bold text-slate-600 mb-4 border-b-2 border-amber-200 pb-1 inline-block">
+                    趣味
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- 趣味1：写真 -->
+                    <div class="bg-white/80 border border-slate-200 p-5 rounded-md">
+                        <h4 class="font-bold text-slate-600 mb-2 flex items-center gap-2">
+                            <span>📷</span> 写真
+                        </h4>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            大学時代に写真を撮る楽しさに気づきました。惹かれた被写体を「一番良いと思う角度」で切り取ることにこだわっています。カメラの設定を操作するのも好きで、特にF22まで絞って画面全体をくっきりと捉える撮り方が好みです。
+                        </p>
+                    </div>
+
+                    <!-- 趣味2：ゲーム -->
+                    <div class="bg-white/80 border border-slate-200 p-5 rounded-md">
+                        <h4 class="font-bold text-slate-600 mb-2 flex items-center gap-2">
+                            <span>🎮</span> ゲーム
+                        </h4>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            原点は『ポケットモンスター 赤・緑』、夢中になったきっかけは小6で兄に勧められた『FINAL FANTASY VII』です。お気に入りは何度も周回し、難しい場面では地道なレベル上げや攻略法を調べて実践するコツコツ派です。
+                        </p>
+                    </div>
+
+                    <!-- 趣味3：観葉植物 -->
+                    <div class="bg-white/80 border border-slate-200 p-5 rounded-md">
+                        <h4 class="font-bold text-slate-600 mb-2 flex items-center gap-2">
+                            <span>🌿</span> 観葉植物
+                        </h4>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            最近増えた新しい趣味です。季節を問わず室内で育てられ、種類ごとにお手入れ方法が異なるため「ゲームの攻略」に似た面白さがあります。ミニ株から迎え入れて成長を楽しんでおり、部屋の緑に日々癒やされています。
+                        </p>
+                    </div>
+                </div>
             </div>
         </section>
 
