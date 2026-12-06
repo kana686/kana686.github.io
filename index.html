@@ -224,19 +224,40 @@
                     </div>
                 </a>
 
-                <!-- カード2（もう1つのアプリや次の作品用） -->
-                <div class="border border-slate-200 rounded-lg overflow-hidden bg-white shadow-sm">
-                    <div class="aspect-video w-full bg-amber-50/40"></div>
+                <!-- カード2：フリマアプリ -->
+                <a href="https://github.com/kana686/fleamarket-app-retry" target="_blank" rel="noopener noreferrer"
+                   class="group block border border-slate-200 rounded-lg overflow-hidden bg-white shadow-sm hover:border-amber-300 transition-colors">
+                    <!-- 画像エリア（上） -->
+                    <div class="aspect-video w-full bg-amber-50/40 overflow-hidden">
+                        <img src="images/fleamarket-app-top.png" alt="フリマアプリのスクリーンショット"
+                             class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200">
+                    </div>
+
+                    <!-- テキスト・ラベルエリア（下） -->
                     <div class="p-6">
-                        <h3 class="text-xl font-bold text-slate-600">作品タイトル2</h3>
-                        <div class="flex flex-wrap gap-1.5 mt-3">
-                            <span class="bg-amber-100 text-slate-600 px-2.5 py-0.5 rounded-md text-xs font-semibold">Laravel</span>
+                        <div class="flex items-start justify-between gap-2">
+                            <h3 class="text-xl font-bold text-slate-600 group-hover:underline">
+                                フリマアプリ
+                            </h3>
+                            <span class="text-xs text-slate-400 shrink-0">GitHub ↗</span>
                         </div>
+
+                        <!-- 使用技術ラベル（「使える技術」と統一） -->
+                        <div class="flex flex-wrap gap-1.5 mt-3">
+                            <span class="bg-amber-100 text-slate-600 px-2.5 py-0.5 rounded-md text-xs font-semibold">Laravel 13</span>
+                            <span class="bg-amber-100 text-slate-600 px-2.5 py-0.5 rounded-md text-xs font-semibold">PHP 8.5</span>
+                            <span class="bg-amber-100 text-slate-600 px-2.5 py-0.5 rounded-md text-xs font-semibold">MySQL</span>
+                            <span class="bg-amber-100 text-slate-600 px-2.5 py-0.5 rounded-md text-xs font-semibold">Docker / Sail</span>
+                            <span class="bg-amber-100 text-slate-600 px-2.5 py-0.5 rounded-md text-xs font-semibold">Fortify</span>
+                            <span class="bg-amber-100 text-slate-600 px-2.5 py-0.5 rounded-md text-xs font-semibold">Stripe</span>
+                        </div>
+
+                        <!-- 簡単な説明文 -->
                         <p class="mt-3 text-sm text-slate-600 leading-relaxed">
-                            作品の説明文がここに入ります。
+                            商品出品・購入、いいねやコメント、プロフィール設定、Stripe決済連携などを備えたフリマWebアプリです。フロントエンドはFigmaを参照して実装しました。
                         </p>
                     </div>
-                </div>
+                </a>
             </div>
         </section>
     </div>
